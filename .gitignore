@@ -1,0 +1,33 @@
+# Secrets — never commit (use settings.example.json as template)
+settings.json
+
+# Large auto-generated / cache directories
+file-history/
+downloads/
+projects/
+tasks/
+telemetry/
+paste-cache/
+backups/
+cache/
+sessions/
+shell-snapshots/
+plans/
+plugins/marketplaces/
+
+# Command history (may contain sensitive paths/data)
+history.jsonl
+
+# Re-downloadable marketplace/plugin data
+.agents/
+plugins/
+ecc/
+
+# Internal state files
+.last-cleanup
+
+# OS files
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
